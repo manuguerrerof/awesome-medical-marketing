@@ -157,6 +157,7 @@ Practical guides to winning patients for a single procedure, written for the cli
 - [El Clic Perdido, otoño 2026](https://medicalmarketing.digital/es/el-clic-perdido-otono-2026/): second wave on the decline of clicks from Google and the rise of AI-assistant visits to Spanish clinics, July to September 2026. (ES)
 - [¿Qué clínica recomienda la IA?](https://medicalmarketing.digital/es/que-clinica-recomienda-la-ia/): 270 ChatGPT and Gemini answers to a patient requesting a clinic across 15 cities and 6 specialties, with agreement near zero (0.04). (ES)
 - [Spain private healthcare Google reviews 2026 (open data)](https://github.com/manuguerrerof/spain-private-healthcare-reviews-2026): aggregated CSV tables of average ratings by sector, province, and region for 29,310 centers, released under CC BY 4.0.
+- [La Nota Dental: Spain Dental Clinics Google Reviews 2026](https://github.com/manuguerrerof/spain-dental-clinics-google-reviews-2026): Open data (CSV, CC BY 4.0) covering 10,066 dental clinics in Spain with 1,331,742 Google reviews: a national comparison of chain vs independent clinics, plus detailed tables for six large cities, 29 municipalities and 36 districts.
 
 ## Choosing an Agency
 - [How to Judge Medical Marketing Agencies](https://medicalmarketing.digital/blog/best-medical-marketing-agencies/): Criteria-based guide to evaluating medical marketing agencies and why healthcare-only specialization matters.
