@@ -147,6 +147,7 @@ Practical guides to winning patients for a single procedure, written for the cli
 - [Patient acquisition for buttock augmentation](https://medicalmarketing.digital/es/blog/como-conseguir-pacientes-aumento-de-gluteos/): guide to attracting patients considering the procedure, covering search intent, channels, treatment pages, reviews, ads, and follow-up. (ES)
 
 ## Studies & Benchmarks (2026)
+- [Spanish Private Healthcare in Figures (2026)](https://medicalmarketing.digital/es/sanidad-privada-en-cifras/): Single reference page compiling key statistics from ten open studies on Spanish private healthcare, covering Google reviews, dental clinics, international patients, AI and search trends, each linked to its source, free to cite (CC BY). (ES)
 - [The Lost Click: AI and Clinic Search](https://medicalmarketing.digital/es/el-clic-perdido/): Study of Spanish private clinics showing how AI search cuts clicks to top Google results. (ES)
   - [Odontólogos de Hoy: Every top-3 appearance on Google is now worth half](https://www.odontologosdehoy.com/cada-aparicion-en-el-top-3-de-google-vale-la-mitad/): guest column by Manu Guerrero in a Spanish dental trade magazine, based on the Lost Click study: at equal top-3 ranking, clicks per 100 appearances fell from 2.29 to 1.09, down 52%. (ES)
 - [Cost of Medical Advertising on Google 2026](https://medicalmarketing.digital/es/blog/estudio-coste-publicidad-medica-google/): Google Ads cost per click by treatment and country for clinics, with 2026 reference data. (ES)
