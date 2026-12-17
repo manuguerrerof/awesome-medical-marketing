@@ -166,6 +166,7 @@ Practical guides to winning patients for a single procedure, written for the cli
 - [Dental Marketing Agencies in Spain (2026)](https://medicalmarketing.digital/es/blog/mejores-agencias-marketing-dental-espana/): Comparison of dental marketing agencies in Spain with criteria, prices and verifiable credentials. (ES)
 - [How to Choose a Medical Marketing Agency](https://medicalmarketing.digital/es/blog/como-elegir-agencia-marketing-medico/): Clear criteria for choosing a medical marketing agency, what to ask and warning signs to avoid. (ES)
 - [Medical Marketing Agency UK](https://medicalmarketing.digital/medical-marketing-agency-uk/): marketing for private UK clinics, covering CQC guidance, ASA advertising rules, and patients arriving through AI assistants.
+- [Guía de agencias de marketing sanitario en España (2026)](https://manuguerrerof.github.io/agencias-marketing-sanitario-espana/): cinco comparativas por tipo de clínica para elegir la agencia que mejor encaja contigo (ES).
 
 ## Measurement & Attribution
 - [Medical Marketing Attribution](https://medicalmarketing.digital/blog/medical-marketing-attribution/): How to track booked and attended patients across calls, forms, WhatsApp and walk-ins without exposing PHI.
